@@ -1,14 +1,13 @@
 # Hola, soy David Rodriguez 👋
 
-Desarrollador Full Stack en formación, actualmente cursando el 
-Máster Full Stack de ConquerBlocks. Busco mi primera oportunidad 
+Desarrollador Full Stack en formación, actualmente cursando el
+Máster Full Stack de ConquerBlocks. Busco mi primera oportunidad
 como desarrollador junior en España.
 
-Me apasiona construir cosas que funcionen bien y escribir código 
+Me apasiona construir cosas que funcionen bien y escribir código
 limpio y mantenible.
 
-🌐 [Ver mi página web](https://david-rr94.github.io)
----
+## 🌐 [Ver mi página web](https://david-rr94.github.io/david-rr94)
 
 ## 🛠️ Tecnologías que manejo
 
@@ -31,7 +30,7 @@ limpio y mantenible.
 
 ## 📚 Formación actual
 
-**Máster Full Stack — ConquerBlocks** *(2024 - presente)*
+**Máster Full Stack — ConquerBlocks** _(2024 - presente)_
 
 Programa intensivo de desarrollo Full Stack. Itinerario:
 
@@ -47,8 +46,8 @@ Programa intensivo de desarrollo Full Stack. Itinerario:
 
 ## 🚀 Proyectos
 
-*Próximamente. Actualmente en fase de formación, 
-los primeros proyectos llegarán pronto.*
+_Próximamente. Actualmente en fase de formación,
+los primeros proyectos llegarán pronto._
 
 ---
 
@@ -61,4 +60,4 @@ los primeros proyectos llegarán pronto.*
 
 ---
 
-*Disponible para trabajo junior en España — Abierto a remoto y presencial*
+_Disponible para trabajo junior en España — Abierto a remoto y presencial_
