@@ -1,8 +1,8 @@
-# Hola, soy David Rodriguez 👋
+# Hola, soy David Rodríguez 👋
 
 Desarrollador Full Stack en formación, actualmente cursando el
 Máster Full Stack de ConquerBlocks. Busco mi primera oportunidad
-como desarrollador junior en España.
+como desarrollador frontend junior en España.
 
 Me apasiona construir cosas que funcionen bien y escribir código
 limpio y mantenible.
@@ -11,20 +11,19 @@ limpio y mantenible.
 
 ## 🛠️ Tecnologías que manejo
 
-**Ya trabajo con:**
+**He practicado con:**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
-**Aprendiendo ahora:**
-
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+
+**Aprendiendo ahora:**
+
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
 
 ---
 
@@ -38,16 +37,15 @@ Programa intensivo de desarrollo Full Stack. Itinerario:
 - ✅ Linux y Terminal
 - ✅ Python
 - ✅ Git y GitHub
-- 🔄 HTML, CSS, JavaScript, TypeScript, React
-- ⏳ SQL, Django, Despliegue
-- ⏳ Java, Node.js
+- ✅ HTML y CSS, con prácticas de maquetación adaptable
+- 🔄 JavaScript: funciones, eventos y manipulación del DOM
 
 ---
 
 ## 🚀 Proyectos
 
-_Próximamente. Actualmente en fase de formación,
-los primeros proyectos llegarán pronto._
+- [Modern Art Gallery](https://github.com/david-rr94/tarea-03-modern-art-gallery). Galería adaptable con HTML, Sass y CSS Grid.
+- [Conquer Academy](https://github.com/david-rr94/tarea-05-proyecto-html-con-estilos). Sitio de varias páginas con catálogo de cursos, blog y formularios.
 
 ---
 
@@ -60,4 +58,4 @@ los primeros proyectos llegarán pronto._
 
 ---
 
-_Disponible para trabajo junior en España — Abierto a remoto y presencial_
+_Disponible para trabajo junior en España — Abierto a remoto e híbrido_
